@@ -1,0 +1,23 @@
+:root {
+  --color-background: #070711;
+  --color-surface: #10101d;
+  --color-surface-light: #171729;
+
+  --color-primary: #8b5cf6;
+  --color-primary-light: #a78bfa;
+  --color-secondary: #22d3ee;
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a9a9bd;
+
+  --color-border: rgba(255, 255, 255, 0.1);
+
+  --container-width: 1180px;
+
+  --radius-small: 10px;
+  --radius-medium: 16px;
+  --radius-large: 24px;
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
