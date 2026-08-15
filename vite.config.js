@@ -1,8 +1,7 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/nexamind-ai-landing-page/', // Sesuaikan dengan nama repository GitHub Anda
-})
+  base: "/nexamind-ai-landing-page/",
+});
